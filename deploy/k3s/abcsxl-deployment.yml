@@ -27,7 +27,7 @@ spec:
     spec:
       containers:
       - name: abcsxl
-        image: quay.io/abcsxl/abcsxl:v2.0.0
+        image: quay.io/abcsxl/www:v2.0.0
         ports:
         - containerPort: 80
         volumeMounts:
